@@ -1,6 +1,12 @@
-#!/usr/bin/bash
-pkg update && pkg install git python -y
-rm -rf ~/Veeremmy
-git clone https://github.com/mashooqq786/Veeremmy.git
-cd ~/Veeremmy
-python3 encrypted.py
+#!/usr/bin/env python3
+import os
+import sys
+import Veerjan
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+if __name__ == "__main__":
+    try:
+        Veerjan.main()
+    except KeyboardInterrupt:
+        sys.exit(0)
