@@ -1,0 +1,3 @@
+#!/data/data/com.termux/files/usr/bin/env bash
+cd "$(dirname "$0")" || exit 1
+python -c 'import Veerjan; Veerjan.BNG_71_() if hasattr(Veerjan, "BNG_71_") else None'
